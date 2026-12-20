@@ -1,6 +1,6 @@
 # k-game-scene
 
-K1523 · 场景切换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1523 · 场景切换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 游戏场景切换状态机，防止非法场景号、禁止加载中重入切换并单调递增场景切换世代号。
 
@@ -11,7 +11,7 @@ K1523 · 场景切换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import game_scene;`：
 
 ```sh
-k add kense-labs/k-game-scene --version "^0.1.0"
+k add kense-labs/k-game-scene --version "^0.1.1"
 k lock
 k audit
 ```
