@@ -1,4 +1,4 @@
-namespace core;
+namespace game_scene_core;
 
 import std;
 

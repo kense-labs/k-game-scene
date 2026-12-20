@@ -1,7 +1,7 @@
 namespace game_scene;
 
 import std;
-import .internal.core;
+import .internal.game_scene_core;
 
 struct SceneManager {
     max_scenes:   i64  = 4,
@@ -28,7 +28,7 @@ fn load_scene(mgr: SceneManager&, scene_id: i64) -> LoadSceneResult {
     if mgr.loading {
         return LoadSceneResult { ok: false, rc: 1, .. };
     }
-    if !core::valid_scene_id(scene_id, mgr.max_scenes) {
+    if !game_scene_core::valid_scene_id(scene_id, mgr.max_scenes) {
         return LoadSceneResult { ok: false, rc: 2, .. };
     }
     mgr.active_scene = scene_id;
