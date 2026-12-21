@@ -17,14 +17,14 @@ struct LoadSceneResult {
     generation:   i64  = 0,
 }
 
-fn scene_diagnostic(rc: i64) -> const u8[:] {
+inline fn scene_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "scene_transition_in_progress"; }
     if rc == 2 { return "invalid_scene_id"; }
     return "unknown_error";
 }
 
-fn load_scene(mgr: SceneManager&, scene_id: i64) -> LoadSceneResult {
+inline fn load_scene(mgr: SceneManager&, scene_id: i64) -> LoadSceneResult {
     if mgr.loading {
         return LoadSceneResult { ok: false, rc: 1, .. };
     }
